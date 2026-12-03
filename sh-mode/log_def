@@ -1,0 +1,9 @@
+# -*- mode: snippet -*-
+# name: log()
+# key: log()
+# group: shell
+# type: snippet
+# contributor: ttych
+# --
+log() { printf >&2 '==> %s\n' "$@"; }
+$0

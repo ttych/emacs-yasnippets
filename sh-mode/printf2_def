@@ -4,8 +4,5 @@
 # group: shell utils
 # type: snippet
 # --
-printf2()
-{
-    printf >&2 "$@"
-}
+printf2() { printf >&2 "$@"; }
 $0

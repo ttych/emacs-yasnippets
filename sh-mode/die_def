@@ -1,0 +1,9 @@
+# -*- mode: snippet -*-
+# name: die()
+# key: die()
+# group: shell
+# type: snippet
+# contributor: ttych
+# --
+die() { printf >&2 'ERROR: %s\n' "$@"; exit 1; }
+$0
